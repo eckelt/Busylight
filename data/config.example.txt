@@ -1,0 +1,29 @@
+# BusyLight-Konfiguration. Kopieren nach data/config.txt und anpassen.
+# Hochladen ins Flash: pio run -t uploadfs
+#
+# Zeilen im Format schluessel=wert, # leitet Kommentare ein.
+
+# WLAN (nur 2,4 GHz)
+ssid=MeinWLAN
+password=geheim
+
+# Name des Macs, auf dem MuteDeck läuft (ohne .local)
+host=MeinMac
+port=3491
+
+# Optional: feste IP, falls der Name per mDNS nicht auflösbar ist
+#fallback_ip=192.168.1.10
+
+# GPIOs der RGB-LED (XIAO ESP32-C3: D3=GPIO5, D2=GPIO4, D1=GPIO3)
+pin_red=5
+pin_green=4
+pin_blue=3
+# Helligkeit je Farbe, 0-255
+red=150
+green=50
+blue=30
+# 1 bei gemeinsamer Anode (LED leuchtet bei LOW)
+led_active_low=0
+
+# Abfrageintervall in Millisekunden
+poll_ms=1500
